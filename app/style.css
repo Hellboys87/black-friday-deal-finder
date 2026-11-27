@@ -166,6 +166,7 @@ a { color: var(--link); }
 }
 
 .evidence { font-size: 0.92rem; color: var(--ink-dim); margin: 0 0 8px; flex: 1; }
+.evidence .why { color: var(--gold); font-weight: 700; }
 
 .checked { font-size: 0.8rem; color: var(--ink-dim); margin: 0 0 10px; }
 

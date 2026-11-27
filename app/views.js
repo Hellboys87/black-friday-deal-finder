@@ -33,7 +33,7 @@ export function dealCard(deal) {
   <h3><a href="#/deal/${encodeURIComponent(deal.id)}">${escape(deal.title)}</a></h3>
   <p class="meta"><span class="store">${escape(deal.store)}</span> &middot; <span class="category">${escape(deal.category)}</span></p>
   <p class="prices"><span class="sale">${usd(deal.price)}</span> <s class="was">${usd(deal.was)}</s> <span class="save">save ${usd(savingDollars(deal))}</span></p>
-  <p class="evidence">${escape(deal.evidence)}</p>
+  <p class="evidence"><span class="why">Why it's a deal:</span> ${escape(deal.evidence)}</p>
   <p class="checked">Checked ${checkLabel(deal.checked)} &middot; ${escape(deal.source)}</p>
   <p class="actions"><a class="store-link" href="${escape(deal.url)}" rel="noopener" target="_blank">View at ${escape(deal.store)} &rarr;</a> <a class="details-link" href="#/deal/${encodeURIComponent(deal.id)}">Details</a></p>
 </article>`;

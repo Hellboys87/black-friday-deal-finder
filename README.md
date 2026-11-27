@@ -15,7 +15,7 @@ and compare the same product across stores.
 ## Run it
 
 ```sh
-node serve.ts
+python3 -m http.server 8080 --directory app
 # open http://localhost:8080
 ```
 
